@@ -1,0 +1,9 @@
+let name: string = "Alice";
+let age: number = 25;
+let isStudent: boolean = true;
+let empty: null = null;
+let anything: any = "Hello";
+anything = 123;
+
+console.log(name, age, isStudent, empty, anything);
+
